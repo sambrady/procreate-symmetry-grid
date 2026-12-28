@@ -27,6 +27,9 @@ Drop it on a reference layer and keep your guides *and* your symmetry.
 2. Import the PNG (wrench > Actions > Add > Insert photo, or drag it in) 
    or the SVG via the Files import.
 3. Set the layer to **Reference** (or move it below/above your artwork).
+4. Set layer to **multiply** if you want the white sections transparent. 
+5. Invert colour using the curves tool and set layer to **screen* if you want light marks instead of dark.
+6. Lock the layer if you want to ensure you don't accidentally move it.
 
 That's it. Switch on symmetry and draw. The grid stays put.
 
