@@ -1,5 +1,7 @@
 # Procreate Symmetry Grid
 
+
+
 A grid overlay for Procreate, made because the drawing guide disappears
 when the symmetry tool is active - frustrating when you're designing
 symmetrical logos or illustration work.
@@ -32,6 +34,12 @@ Drop it on a reference layer and keep your guides *and* your symmetry.
 6. Lock the layer if you want to ensure you don't accidentally move it.
 
 That's it. Switch on symmetry and draw. The grid stays put.
+
+## Preview image
+
+This shows how content appears under the design when set to normal blend mode and to multiply blend mode. The lines are 1px wide, so scaled down here they will appear more faint than in actuality.
+
+<img src="preview.png" width="700" alt="Procreate symmetry grid preview showing a panel under the grid, and a panel under the grid in multiply mode">
 
 ## License
 
