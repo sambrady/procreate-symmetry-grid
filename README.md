@@ -1,2 +1,36 @@
-# procreate-symmetry-grid
-Grid overlay (100/200/400px) for Procreate. A grid guide that work with the symmetry tool. 
+# Procreate Symmetry Grid
+
+A grid overlay for Procreate, made because the drawing guide disappears
+when the symmetry tool is active - frustrating when you're designing
+symmetrical logos or illustration work.
+
+Drop it on a reference layer and keep your guides *and* your symmetry.
+
+## What's included
+
+| File | Use it for |
+|------|-----------|
+| `grid-white-black.png` | Import as a layer, set to **Reference**. It works over or under your artwork. |
+| `grid-white-black.svg` | Import as vector. Scales cleanly to any canvas size. |
+
+## Details
+
+- Grid increments: 100 / 200 / 400px
+- 1px stroke, white **and** black dashing (visible on any background)
+- No fill - fully transparent background
+- major grid line aligned to canvas centre (vertically and horizontally)
+- PNG canvas: 2732 x 2048px (matches iPad Pro 12.9"). Use the SVG for other devices
+
+## How to use
+
+1. Open your Procreate document.
+2. Import the PNG (wrench > Actions > Add > Insert photo, or drag it in) 
+   or the SVG via the Files import.
+3. Set the layer to **Reference** (or move it below/above your artwork).
+
+That's it. Switch on symmetry and draw. The grid stays put.
+
+## License
+
+Free to use for personal and commercial work. Attribution appreciated
+but not required.
